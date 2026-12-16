@@ -1,0 +1,62 @@
+name: Build APK
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      # The repo only holds lib/, assets/ and pubspec.yaml.
+      # Generate the android/ folder, then restore our own files.
+      - name: Generate Android project
+        run: |
+          mkdir -p /tmp/keep/lib
+          cp pubspec.yaml /tmp/keep/pubspec.yaml
+          cp lib/main.dart /tmp/keep/lib/main.dart
+          flutter create --platforms=android --project-name toddler_english --org com.wedi .
+          cp /tmp/keep/pubspec.yaml pubspec.yaml
+          cp /tmp/keep/lib/main.dart lib/main.dart
+          rm -rf test
+
+      # Android 11+ needs this, or text-to-speech stays silent.
+      - name: Allow TTS service in manifest
+        run: |
+          python3 - <<'EOF'
+          p = "android/app/src/main/AndroidManifest.xml"
+          s = open(p, encoding="utf-8").read()
+          intent = '<intent><action android:name="android.intent.action.TTS_SERVICE"/></intent>'
+          if "TTS_SERVICE" not in s:
+              if "<queries>" in s:
+                  s = s.replace("<queries>", "<queries>" + intent, 1)
+              else:
+                  s = s.replace("<application", "<queries>" + intent + "</queries>\n    <application", 1)
+              open(p, "w", encoding="utf-8").write(s)
+          EOF
+
+      - name: Install packages
+        run: flutter pub get
+
+      - name: Build release APK
+        run: flutter build apk --release
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: little-words-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
+          retention-days: 30
