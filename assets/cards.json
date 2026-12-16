@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Animals", "fa": "حیوانات", "emoji": "🐶", "color": "FFB74D",
+    "cards": [
+      {"word": "Cat", "fa": "گربه", "emoji": "🐱"},
+      {"word": "Dog", "fa": "سگ", "emoji": "🐶"},
+      {"word": "Cow", "fa": "گاو", "emoji": "🐮"},
+      {"word": "Duck", "fa": "اردک", "emoji": "🦆"},
+      {"word": "Fish", "fa": "ماهی", "emoji": "🐟"},
+      {"word": "Bird", "fa": "پرنده", "emoji": "🐦"},
+      {"word": "Horse", "fa": "اسب", "emoji": "🐴"},
+      {"word": "Sheep", "fa": "گوسفند", "emoji": "🐑"}
+    ]
+  },
+  {
+    "name": "Fruits", "fa": "میوه‌ها", "emoji": "🍎", "color": "EF5350",
+    "cards": [
+      {"word": "Apple", "fa": "سیب", "emoji": "🍎"},
+      {"word": "Banana", "fa": "موز", "emoji": "🍌"},
+      {"word": "Orange", "fa": "پرتقال", "emoji": "🍊"},
+      {"word": "Grapes", "fa": "انگور", "emoji": "🍇"},
+      {"word": "Strawberry", "fa": "توت‌فرنگی", "emoji": "🍓"},
+      {"word": "Watermelon", "fa": "هندوانه", "emoji": "🍉"},
+      {"word": "Pear", "fa": "گلابی", "emoji": "🍐"},
+      {"word": "Lemon", "fa": "لیمو", "emoji": "🍋"}
+    ]
+  },
+  {
+    "name": "Colors", "fa": "رنگ‌ها", "emoji": "🌈", "color": "AB47BC",
+    "cards": [
+      {"word": "Red", "fa": "قرمز", "emoji": "🔴"},
+      {"word": "Blue", "fa": "آبی", "emoji": "🔵"},
+      {"word": "Green", "fa": "سبز", "emoji": "🟢"},
+      {"word": "Yellow", "fa": "زرد", "emoji": "🟡"},
+      {"word": "Orange", "fa": "نارنجی", "emoji": "🟠"},
+      {"word": "Purple", "fa": "بنفش", "emoji": "🟣"},
+      {"word": "Black", "fa": "مشکی", "emoji": "⚫"},
+      {"word": "White", "fa": "سفید", "emoji": "⚪"}
+    ]
+  },
+  {
+    "name": "Body", "fa": "بدن", "emoji": "🖐️", "color": "26A69A",
+    "cards": [
+      {"word": "Eyes", "fa": "چشم", "emoji": "👀"},
+      {"word": "Nose", "fa": "بینی", "emoji": "👃"},
+      {"word": "Mouth", "fa": "دهان", "emoji": "👄"},
+      {"word": "Ear", "fa": "گوش", "emoji": "👂"},
+      {"word": "Hand", "fa": "دست", "emoji": "✋"},
+      {"word": "Foot", "fa": "پا", "emoji": "🦶"},
+      {"word": "Tongue", "fa": "زبان", "emoji": "👅"},
+      {"word": "Tooth", "fa": "دندان", "emoji": "🦷"}
+    ]
+  },
+  {
+    "name": "Home", "fa": "خانه", "emoji": "🏠", "color": "42A5F5",
+    "cards": [
+      {"word": "Ball", "fa": "توپ", "emoji": "⚽"},
+      {"word": "Bed", "fa": "تخت", "emoji": "🛏️"},
+      {"word": "Chair", "fa": "صندلی", "emoji": "🪑"},
+      {"word": "Door", "fa": "در", "emoji": "🚪"},
+      {"word": "Cup", "fa": "لیوان", "emoji": "🥛"},
+      {"word": "Book", "fa": "کتاب", "emoji": "📖"},
+      {"word": "Car", "fa": "ماشین", "emoji": "🚗"},
+      {"word": "Key", "fa": "کلید", "emoji": "🔑"}
+    ]
+  }
+]
